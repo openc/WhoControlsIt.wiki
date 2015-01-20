@@ -33,11 +33,17 @@ Related code available in [whocontrolsit-rdf](https://github.com/elf-pavlik/whoc
   rdfs:subClassOf :ControlRelationship
 
 :control a owl:ObjectProperty;
-  rdfs:comment "Relationship in which the subject has controls"@en .
+  rdfs:comment "Relationship in which the subject has controls"@en;
+  rdfs:domain :Entity;
+  rdfs:range :ControlRelationship .
 
 :over a owl:ObjectProperty;
-  rdfs:comment "Entity, control over which relationship expreses"@en .
+  rdfs:comment "Entity, control over which relationship expreses"@en;
+  rdfs:domain :ControlRelationship;
+  rdfs:range :Entity .
 
 :percentage a owl:DatatypeProperty;
-  rdfs:comment "% 0-100"@en .
+  rdfs:comment "% 0-100"@en;
+  rdfs:domain :ControlRelationship;
+  rdfs:range xsd:decimal .
 ```
