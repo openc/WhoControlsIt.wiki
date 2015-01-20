@@ -13,22 +13,31 @@ Related code available in [whocontrolsit-rdf](https://github.com/elf-pavlik/whoc
 <http://ns.whocontrolsit.com> a owl:Ontology;
   rdfs:comment "A vocabulary for representing beneficial ownership"@en .
 
-:Entity a owl:Class
+:Entity a owl:Class;
   rdfs:comment "Generic top level class for representing business entities"@en .
 
-:Person a owl:Class
-  rdfs:comment "Represents an individual"@en .
-  rdfs:subClassOf :Entity
+:Person a owl:Class;
+  rdfs:comment "Represents an individual"@en;
+  rdfs:subClassOf :Entity .
 
-:Company a owl:Class
-  rdfs:comment "Represents a company"@en .
-  rdfs:subClassOf :Entity
+:Company a owl:Class;
+  rdfs:comment "Represents a company"@en;
+  rdfs:subClassOf :Entity .
 
-:ControlRelationship a owl:Class
-  rdfs:comment "Generic top level class for representing control relationships"@en .
-  rdfs:subClassOf :ControlRelationship
+:ControlRelationship a owl:Class;
+  rdfs:comment "Generic top level class for representing control relationships"@en;
+  rdfs:subClassOf :ControlRelationship .
 
-:Shareholding a owl:Class
+:Shareholding a owl:Class;
   rdfs:comment "Represents relationship based on holding percentage of shares"@en .
   rdfs:subClassOf :ControlRelationship
+
+:control a owl:ObjectProperty;
+  rdfs:comment "Relationship in which the subject has controls"@en .
+
+:over a owl:ObjectProperty;
+  rdfs:comment "Entity, control over which relationship expreses"@en .
+
+:percentage a owl:DatatypeProperty;
+  rdfs:comment "% 0-100"@en .
 ```
