@@ -1,4 +1,4 @@
-First draft of [OWL](http://www.w3.org/TR/owl2-overview/) Ontology.
+First draft of [OWL](http://www.w3.org/TR/owl2-overview/) Ontology, based on article [Every person’s guide to Beneficial Ownership/ company control as data](http://blog.opencorporates.com/2015/01/18/every-persons-guide-to-beneficial-ownership-company-control-as-data/)
 
 Related code available in [whocontrolsit-rdf](https://github.com/elf-pavlik/whocontrolsit-rdf)
 
